@@ -1,0 +1,5 @@
+Prompt 1
+I want to make an interactive dashboard that allows me to visualize data in many different ways. I am going to provide the data for you, so please set up the dashboard with it accurately.
+
+prompt 2
+Let's make these cards white

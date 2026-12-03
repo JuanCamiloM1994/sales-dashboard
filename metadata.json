@@ -1,0 +1,8 @@
+{
+  "name": "Sales-Dashboard",
+  "description": "Interactive multi-view data visualization dashboard for exploring structured datasets across charts, pivots, and data grids.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
